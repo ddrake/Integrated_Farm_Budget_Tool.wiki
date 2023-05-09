@@ -9,8 +9,8 @@ For now, this wiki is geared toward collaborators, with thoughts on how the appl
 * A user logging in for the first time sees a dashboard page with a button "Add a Farm Year".  A returning user may also see links to view or edit information for existing Farm Years.  Clicking "Add a Farm Year" opens a form with required fields:
    * Farm name
    * Crop year (default to current year)
-   * State (one of 33 supported states)
-   * Primary county
+   * State (one of 33 [supported states](https://github.com/ddrake/Integrated_Farm_Budget_Tool/wiki/Unsupported-states-and-counties))
+   * Primary county (one of 2517 [supported counties](https://github.com/ddrake/Integrated_Farm_Budget_Tool/wiki/Unsupported-states-and-counties))
    * Cropland acres owned
    * Cropland acres rented
    * ... a few other fields
