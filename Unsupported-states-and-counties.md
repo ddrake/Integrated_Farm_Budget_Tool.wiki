@@ -6,7 +6,7 @@ Alaska, Arizona, California, Connecticut, Delaware, Hawaii, Maine, Massachusetts
 
 # Unsupported Counties
 
-The following 263 counties are not supported, though they are in states which are supported.  The reason is that none of the currently supported crops (i.e. conventional corn, soybeans, wheat) are insurable by the USDA Risk Management Agency (RMA) in these counties:
+The following 260 counties are not supported, though they are in states which are supported.  The reason is that none of the currently supported crops (i.e. conventional corn, soybeans, wheat) are insurable by the USDA Risk Management Agency (RMA) in these counties:
 
 **Alabama**: Coosa, Jefferson, Walker
 
