@@ -8,9 +8,9 @@ Alaska, Arizona, California, Connecticut, Delaware, Hawaii, Maine, Massachusetts
 
 The following 263 counties are not supported, though they are in states which are supported.  The reason is that none of the currently supported crops (i.e. conventional corn, soybeans, wheat) are insurable by the USDA Risk Management Agency (RMA) in these counties:
 
-**Alabama**: Coosa, Jefferson Walker
+**Alabama**: Coosa, Jefferson, Walker
 
-**Arkansas**: Baxter, Boone, Calhoun, Carroll, Cleburne, Cleveland, Columbia, Dallas, Fulton, Garland, Grant, Howard, Izard, Madison, Marion, Montgomery, Newton, Ouachita, Pike, Polk, Saline, Scott, Searcy, Sharp, Stone, Union, Van Buren, Washington
+**Arkansas**: Baxter, Boone, Calhoun, Carroll, Cleburne, Cleveland, Columbia, Dallas, Fulton, Garland, Grant, Izard, Madison, Marion, Montgomery, Newton, Ouachita, Pike, Polk, Saline, Scott, Searcy, Sharp, Stone, Union, Van Buren, Washington
 
 **Colorado**: Archuleta, Broomfield, Chaffee, Clear Creek, Custer, Douglas, Eagle, Fremont, Garfield, Gilpin, Grand, Gunnison, Hinsdale, Huerfano, Jackson, Lake, Mineral, Ouray, Park, Pitkin, San Juan, Summit, Teller
 
@@ -21,17 +21,18 @@ The following 263 counties are not supported, though they are in states which ar
 **Idaho**: Boise, Shoshone
 
 **Kentucky**: Bell, Elliott, Floyd, Harlan, Jackson, Johnson, Knott, Lee, Leslie, Letcher, Mccreary, Magoffin, Martin, Owsley, Perry, Pike
-Louisiana: Assumption, Claiborne, Jackson, Jefferson, Lincoln, Livingston, Orleans, Plaquemines, Sabine, St Bernard, St Charles, Terrebonne, Union, Vernon, Webster, Winn
+
+**Louisiana**: Assumption, Claiborne, Jackson, Jefferson, Lincoln, Livingston, Orleans, Plaquemines, Sabine, St Bernard, St Charles, Terrebonne, Union, Vernon, Webster, Winn
 
 **Maryland**: Baltimore City
 
 **Michigan**: Baraga, Crawford, Gogebic, Iron, Keweenaw, Roscommon
 
-**Minnesota**: Cook, Lake, Ramsey
+**Minnesota**: Cook, Lake
 
 **Mississippi**: Forrest, Harrison, Neshoba
 
-**Missouri**: Carter, Iron, Oregon, Ozark, Reynolds, Shannon, Stone, Taney, Washington, St. Louis City
+**Missouri**: Carter, Iron, Oregon, Ozark, Reynolds, Shannon, Stone, Taney, St. Louis City
 
 **Montana**: Lincoln, Silver Bow
 
