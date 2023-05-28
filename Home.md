@@ -6,7 +6,7 @@ For now, this wiki is geared toward collaborators, with thoughts on how the appl
 
 * A new user visiting the site sees a page with some tasteful graphics, explanatory text and a button "Click to sign up for free".  It might be nice to let a non-logged in visitor play with a sample farm and budget, perhaps allowing changes only to sensitivity parameters, but letting the visitor see what a budget looks like, what a sensitivity table looks like, etc...
 * When a user clicks to sign up, they enter a username, password and email address.  They get an email confirmation code sent to their inbox.  After clicking this, they become an active user.
-* A user logging in for the first time sees a dashboard page with a button "Add a Farm".  A returning user may also see links to view, edit, or delete existing Farm years.  Clicking "Add a Farm" opens a form with required fields:
+* A user logging in for the first time sees a dashboard page with a button "Add a Farm".  A returning user may also see links to view, edit, or delete existing farms (farm years).  To prevent some denial of service attacks, a limit of 10 farms per crop year per user is imposed.  Most users will have only one farm for a given crop year.  Clicking "Add a Farm" opens a form with required fields:
    * Farm name
    * State (one of 33 [supported states](Unsupported-states-and-counties))
    * Primary county (one of 2517 [supported counties](Unsupported-states-and-counties))
