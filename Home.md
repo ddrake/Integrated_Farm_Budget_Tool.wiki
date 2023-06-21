@@ -11,8 +11,11 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 * Adding a farm automatically adds the set of 'farm crops' which can be insured by the USDA Risk Management Agency (RMA).  If any of these crops is not included in your crop plan, simply leave its planted acres set to zero and don't add a "budget" for it.
 * For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office.
 * You will also want to add a "budget" for each of your farm crops, by selecting one from the list that best matches your yield and land rent cost.  This will bring in a number of cost items to help you get started quickly.  All budget items can be edited as desired, but with the understanding that cost items correlate strongly with yield, so that changes to the expected yield may necessitate changes to cost items to maintain the overall accuracy of the budget.
-* You can edit your market crops to reflect any marketed grain or locked basis
-* You can edit your FSA crops with your PLC yield and initial allocation of base acres to PLC or ARC-CO.
+* You can edit your corresponding "market crops" to reflect any marketed grain or locked basis
+* You can edit your corresponding "FSA crops" with your PLC yield and initial allocation of base acres to PLC or ARC-CO.
 * Once your crops are set up to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
+* The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit.
+* You can apply individual yield and price sensitivity parameters to each crop and view the results in the detailed budget.
+* Soon you will be able to save a baseline budget and view its variance with respect to a modified "actual" budget.
 
 
