@@ -21,5 +21,9 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 * Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections and choose selections in your risk comfort zone.
 * Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.
 * When the crop year is complete, and if you know the actual revenue and costs for the crop year, you can adjust any and all budget items to reflect the actual outcome and view variances against the baseline budget.
+## Getting Help
+* If you encounter an issue with this application, please feel free to post an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) with any information that you think might help us to resolve it.  You can also create an issue if you notice a feature that could be useful is missing from this tool.
+* For general questions on using the tool, try posting to the [Discussions](https://github.com/ddrake/Integrated_Farm_Budget_Tool/discussions) forum, or if you're already an expert, consider contributing to the project by answering questions asked by newcomers.
+
 
 
