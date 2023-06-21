@@ -5,7 +5,7 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 ## Getting Started
 * Point your browser at [ifbt.farm](https://ifbt.farm)
 * Register for free (Your email address will never be shared by us).
-* Once logged in, you will be directed to your Dashboard, where you can add a farm for the current crop year.  To add a farm, simply specify a farm name, your state and primary county (the county where most of your farming is done).
+* Once logged in, you will be directed to your dashboard, where you can add a farm for the current crop year.  To add a farm, simply specify a farm name, your state and primary county (the county where most of your farming is done).
 * If your state or county is [not supported](https://github.com/ddrake/Integrated_Farm_Budget_Tool/wiki/Unsupported-states-and-counties), please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
 * Adding a farm automatically adds the set of 'farm crops' which can be insured by the USDA Risk Management Agency (RMA).  If any of these crops is not included in your crop plan, simply leave its planted acres set to zero and don't add a budget for it.
 * For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office.
