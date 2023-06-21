@@ -1,2 +1,17 @@
-Welcome to the Integrated Farm Budget Tool (IFBT) wiki!
+# Welcome to the Integrated Farm Budget Tool (IFBT) wiki!
+## About IFBT
+The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make optimal selections for Title (government program), Crop Insurance and Grain Marketing.
+
+## Getting Started
+* Point your browser at [ifbt.farm](https://ifbt.farm)
+* Register for free (Your email address will never be shared).
+* Once logged in, you will be directed to your Dashboard, where you can add a farm for the current crop year.  To add a farm, simply specify a farm name, your state and primary county (the county where most of your farming is done).
+* If your state or county is not supported, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
+* Adding a farm automatically adds the set of 'farm crops' which can be insured by the USDA Risk Management Agency (RMA).  If any of these crops is not included in your crop plan, simply leave its planted acres set to zero and don't add a budget for it.
+* For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office.
+* You will also want to add a "budget" for each of your farm crops, by selecting one from the list that best matches your yield and land rent cost.  This will bring in a number of cost items to get started quickly.  All budget items can be edited as desired, but with the understanding that cost items correlate strongly with yield, so that changes to the expected yield may necessitate changes to cost items to maintain accuracy.
+* You can edit your market crops to reflect any marketed grain or locked basis
+* You can edit your FSA crops with your PLC yield and initial allocation of base acres to PLC or ARC-CO.
+* Once your crops are set up to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
+
 
