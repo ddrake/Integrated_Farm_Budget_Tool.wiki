@@ -3,6 +3,7 @@
 The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make optimal selections for _Title_ (government program), _Crop Insurance_ and _Grain Marketing_.  It tracks relevant harvest futures prices and calculates estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
 
 ## Getting Started
+* The best time to start budgeting a crop year is in January or February so that you can make decisions on crop insurance and title in February and March and begin to forward contract your crop. 
 * Point your browser at [ifbt.farm](https://ifbt.farm)
 * Register for free (Your email address will never be shared by us).
 * Once logged in, you will be directed to your dashboard, where you can add a farm for the current crop year.  To add a farm, simply specify a farm name, your state and primary county (the county where most of your farming is done).
@@ -16,6 +17,9 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 * Once your crops are set up to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
 * The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit assuming that changes to price and yield affect all crops proportionally.
 * You can also apply individual yield and price sensitivity parameters to each crop and view the results in the detailed budget.
-* Soon you will be able to save a baseline budget and view its variance with respect to a modified "actual" budget.
+* Soon you will be able to save a baseline budget and later view its variance with respect to a modified "actual" budget.
+* Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections and choose selections in your risk comfort zone.
+* Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.
+* When the crop year is complete, and if you know the actual revenue and costs for the crop year, you can adjust any and all budget items to reflect the actual outcome and view variances against the baseline budget.
 
 
