@@ -2,4 +2,4 @@ A set of about 261 pre-defined crop-specific budgets are defined for the applica
 
 Key properties of these budgets are the farm and county yields and the land rent costs.  It's recommended to select a budget for each crop whose yields and rents match those of your county fairly closely.  Once you've added a budget to a crop, you can edit the individual values as desired, bearing in mind that yields and costs are generally closely correlated, so changes to yields may require corresponding changes to cost items for accuracy.
 
-For users with both full season and FAC soybeans acres, a weighted average of the county yields for these two farm crops will be used to estimate the county yield used to estimate crop insurance indemnity payments.
+For users with both full season and FAC soybeans acres, a weighted average of the county yields for these two farm crops will be used to compute a *soybean county yield* used to estimate crop insurance indemnity payments.
