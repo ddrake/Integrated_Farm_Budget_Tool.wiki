@@ -1,4 +1,4 @@
-The IFBT team is very thankful for the timely and detailed responses to our questions related to RMA rules and data sets by 
+The IFBT team is very grateful for the timely and detailed responses to our questions related to RMA rules and data sets by 
 
 ```
 Megan Heyns, 
