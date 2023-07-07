@@ -1,4 +1,4 @@
-A set of about 261 pre-defined crop-specific budgets are defined for the application each year.  These are assembled from public and government sources and released over a period ranging from October preceding the crop year to April of the crop year.
+A set of about 261 pre-defined crop-specific budgets are defined for the application each year.  Data from public and government sources are collected and assembled into a consistent format and released over a period ranging from October preceding the crop year to April of the crop year.
 
 Key properties of these budgets are the farm and county yields and the land rent costs.  It's recommended to select a budget for each crop from a comparable region whose yields and rents match those of your county fairly closely.  Selecting a budget creates a copy of the original budget linked to your crop.  Once you've added a budget to a crop, you can edit the individual budget item values as desired, bearing in mind that yields and costs are generally closely correlated, so changes to yields may require corresponding changes to cost items for accuracy.
 
