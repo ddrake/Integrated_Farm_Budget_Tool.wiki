@@ -4,6 +4,7 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 
 ## Getting Started
 ### Register
+![](https://drive.google.com/file/d/1bmjDetm39OdSi7UkPb-pZdxNPDGeFrNq/view?usp=sharing)
 * The best time to start budgeting a crop year is in January or early February so you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
 * Point your browser at [ifbt.farm](https://ifbt.farm)
 * Register for free (Your email address will never be shared by us).
