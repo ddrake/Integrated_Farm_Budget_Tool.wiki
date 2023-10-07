@@ -39,8 +39,10 @@ If your state or county is [not supported](Unsupported-states-and-counties), it'
 
 Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated FSA Crop, one of Corn, Beans or Wheat, is created.
 
-#### Update your farm year
-The Farm-specific Data detail view and edit form allow you to update specific information about your farm, which will be included in your budget.
+#### View and Update your Farm Year Details
+You may notice that there are quite a few zero values on the Farm-specific Data detail view.
+
+Click the Edit button at the bottom of the page to update specific information about your farm, which will be included in your budget.
 
 #### Update your farm crops
 The Crop Acreage / Crop Insurance list view displays key information about the crops you intend to plant.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
