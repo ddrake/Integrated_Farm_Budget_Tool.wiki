@@ -6,9 +6,13 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 
 ### Getting Started
 #### Register
-* The best time to start budgeting a crop year is in January or early February so you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
-* Point your browser at [ifbt.farm](https://ifbt.farm)
-* Register for free (Your email address will never be shared by us).
+The best time to start budgeting a crop year is in January or early February so you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
+
+Point your browser at [ifbt.farm](https://ifbt.farm)
+
+Register for free (Your email address will never be shared by us).
+![](https://ifbt.farm/static/main/images/wiki/register.png)
+
 * Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
 * Once logged in, you will be prompted to add a farm for the current crop year.
 * If at any time, you decide that this tool is not for you, you can simply delete all your farm years, and then click the "Delete Account" link in the top right of the page.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
