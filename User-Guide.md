@@ -39,15 +39,30 @@ If your state or county is [not supported](Unsupported-states-and-counties), it'
 
 Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated FSA Crop, one of Corn, Beans or Wheat, is created.
 
+After creating your farm you'll be returned to your Farm Years page.
+
+![](https://ifbt.farm/static/main/images/wiki/farm_years.png?id=1)
+
+Next, click on the Dashboard link for your new farm.  The Dashboard provides easy access to all your input data and outputs.  We'll need to input some data before the outputs will be useful.
+
+![](https://ifbt.farm/static/main/images/wiki/dashboard.png?id=1)
+
 #### View and Update your Farm Year Details
-You may notice that there are quite a few zero values on the Farm-specific Data detail view.
+
+If you click on your Farm Year Details, you may notice that there are quite a few zero values on the detail view.
+
+![](https://ifbt.farm/static/main/images/wiki/farm_year_details.png?id=1)
 
 Click the Edit button at the bottom of the page to update specific information about your farm, which will be included in your budget.
 
 #### Update your farm crops
-The Crop Acreage / Crop Insurance list view displays key information about the crops you intend to plant.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
+The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values. Once you've made your acreage allocation decisions, these fields will not likely need to change.  It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
 
-For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of budgets.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office for precise values.
+![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
+
+The bottom part of this form lets you update your crop insurance choices.  After viewing "sensitivity tables", to be discussed below, you may wish to change some of these settings and compare outcomes under a range of possible yields and harvest prices.
+
+![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
 #### Add budgets
 You will want to add a "budget" for any crop for which you have title acreage (PLC or ARC-CO). Try to select one from the list that best matches yield and land rent (as well as your region, if budgets are available for it).  This will bring in a number of cost items to help you get started quickly.  All budget items can be edited as desired, but with the understanding that cost items correlate strongly with yield, so that changes to the expected yield may necessitate changes to cost items to maintain the overall accuracy of the budget.  For more information, see the [Farm Crop Budgets](Farm-Crop-Budgets) page.
