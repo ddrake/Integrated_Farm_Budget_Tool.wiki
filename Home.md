@@ -1,10 +1,11 @@
 # Welcome to the Integrated Farm Budget Tool (IFBT) Wiki!
 ## About IFBT
+![](https://ifbt.farm/static/main/images/corn.png)
+
 The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make optimal selections for _Title_ (government program), _Crop Insurance_ and _Grain Marketing_ by minimizing risk profile in the context of projected cash flow.  It tracks relevant harvest futures prices and calculates estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
 
 ## Getting Started
 ### Register
-![](https://ifbt.farm/corn.png)
 * The best time to start budgeting a crop year is in January or early February so you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
 * Point your browser at [ifbt.farm](https://ifbt.farm)
 * Register for free (Your email address will never be shared by us).
