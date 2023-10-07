@@ -1,4 +1,4 @@
-# Integrated Farm Budget Tool (IFBT) Wiki!
+# Integrated Farm Budget Tool (IFBT) Documentation
 ## About IFBT
 ![](https://ifbt.farm/static/main/images/corn.png)
 
