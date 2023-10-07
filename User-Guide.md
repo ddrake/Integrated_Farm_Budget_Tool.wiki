@@ -37,33 +37,47 @@ If your farm land lies in disconnected regions, you may wish to create more than
 
 If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
 
-Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).
+Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated FSA Crop, one of Corn, Beans or Wheat, is created.
 
 #### Update your farm year
-* The farm-specific data detail view and edit form allow you to update specific information about your farm, which will make your budget more accurate.
-#### Update your crop acreage / crop insurance key information
-* If there are any of automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
-* For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of budgets.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office for precise values.
+The Farm-specific Data detail view and edit form allow you to update specific information about your farm, which will be included in your budget.
+
+#### Update your farm crops
+The Crop Acreage / Crop Insurance list view displays key information about the crops you intend to plant.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
+
+For each crop you do intend to plant, you will want to edit it to match your situation as accurately as possible.  It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of budgets.  For some items, such as trend-adjusted APH yield, corn base acres, or PLC yield, you may need to consult your crop insurance agent or FSA office for precise values.
+
 #### Add budgets
-* You will want to add a "budget" for any crop for which you have title acreage (PLC or ARC-CO). Try to select one from the list that best matches yield and land rent (as well as your region, if budgets are available for it).  This will bring in a number of cost items to help you get started quickly.  All budget items can be edited as desired, but with the understanding that cost items correlate strongly with yield, so that changes to the expected yield may necessitate changes to cost items to maintain the overall accuracy of the budget.  For more information, see the [Farm Crop Budgets](Farm-Crop-Budgets) page.
-* The "yield variability" value is the percentage of your total non-land cost which varies with yield.  For example, replacement fertilizer is proportional to yield.  The value included with the budget can be edited, but this should be done only after analyzing each cost item for its variability and contribution to non-land cost.
-#### Update Market crops with information required to compute grain revenue
-* You should edit your corresponding _Market crops_ to reflect any marketed grain or locked basis and provide a default basis for un-marketed grain.
+You will want to add a "budget" for any crop for which you have title acreage (PLC or ARC-CO). Try to select one from the list that best matches yield and land rent (as well as your region, if budgets are available for it).  This will bring in a number of cost items to help you get started quickly.  All budget items can be edited as desired, but with the understanding that cost items correlate strongly with yield, so that changes to the expected yield may necessitate changes to cost items to maintain the overall accuracy of the budget.  For more information, see the [Farm Crop Budgets](Farm-Crop-Budgets) page.
+
+The "yield variability" value is the percentage of your total non-land cost which varies with yield.  For example, replacement fertilizer is proportional to yield.  The value included with the budget can be edited, but this should be done only after analyzing each cost item for its variability and contribution to non-land cost.
+
+#### Update Market crops
+You should edit your corresponding _Market crops_ and _Contracts_ to reflect any contracted futures or basis and provide a default basis for un-marketed grain.
+
 #### Update FSA crops with information neeed to compute government title payments.
-* You should edit your corresponding _FSA crops_ with your PLC yield and initial allocation of base acres to PLC or ARC-CO.
+You should edit your corresponding _FSA crops_ with your PLC yield and initial allocation of base acres to PLC or ARC-CO.
+
 #### Viewing Outputs
-* Once your crops are set up to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
-* The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit assuming that changes to price and yield affect all crops proportionally.
-* You can also apply individual yield and price sensitivity parameters to each crop and view the results in the detailed budget.
+Once your crops are set up to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
+
+The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit assuming that changes to price and yield affect all crops proportionally.
+
+You can also apply individual yield and price sensitivity parameters to each crop and view the results in the detailed budget.
+
 #### Decision Phase
-* Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and choose selections that provide the best trade off between low costs and low risk to your bottom line.
+Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and choose selections that provide the best trade off between low costs and low risk to your bottom line.
+
 #### Post-Decision Phase
-* Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.
-* Updating your contracted prices and basis as the crop year proceeds will improve revenue estimates.
-* When the crop year is complete, and if you know the actual revenue and costs for the crop year, you can adjust budget items to reflect the actual outcome and view variances against the baseline budget.
-#### Budget Work in progress
-* A revenue breakdown will soon be added to the detailed budget.
-* Soon you will be able to save a baseline budget and later view its _variance_ with respect to your current "actual" budget.
-### Getting Help
-* If you encounter an issue with this application, please feel free to post an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) with any information that you think might help us to resolve it.  You can also create an issue if you notice a feature that could be useful is missing from this tool.
-* For general questions on using the tool, try posting to the [Discussions](https://github.com/ddrake/Integrated_Farm_Budget_Tool/discussions) forum, or if you're already an expert, consider contributing to the project by answering questions asked by newcomers.
+Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.
+
+Updating your contracted prices and basis as the crop year proceeds will improve revenue estimates.
+
+When the crop year is complete, and if you know the actual revenue and costs for the crop year, you can adjust budget items to reflect the actual outcome and view variances against the baseline budget.
+
+### More Information / Getting Help
+You may wish to watch some or all of the [tutorial videos](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U), which cover in more detail strategies for using this tool to make the best possible decisions for your farm.
+
+If you ever encounter a 500 response code (Application Error), you can be sure that we've already been notified of the issue, and that it will be solved as soon as possible.  We'll notify you by email when it has been fixed.  If you think you've found a computation error (i.e. incorrect value reported) with this application, please feel free to post an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) with any information that you think might help us to resolve it.  You can also create an issue here if you notice a feature that could be useful is missing from this tool.
+
+For general questions on using the tool, try posting to the [Discussions](https://github.com/ddrake/Integrated_Farm_Budget_Tool/discussions) forum, or if you're already an expert, consider contributing to the project by answering questions asked by newcomers.
