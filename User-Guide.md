@@ -29,10 +29,16 @@ Once logged in, you will be directed to your farm years page and prompted to add
 If at any time, you decide that this tool is not for you, you can simply *delete all your farm years*, and then click the "Delete Account" link in the top right of the page.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
 
 #### Add a farm year
-* To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
-* If your farm land lies in disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
-* If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
-* Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).
+To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
+
+![](https://ifbt.farm/static/main/images/wiki/create_farm_year.png?id=1)
+
+If your farm land lies in disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
+
+If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
+
+Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).
+
 #### Update your farm year
 * The farm-specific data detail view and edit form allow you to update specific information about your farm, which will make your budget more accurate.
 #### Update your crop acreage / crop insurance key information
