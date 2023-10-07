@@ -14,9 +14,15 @@ Register for free (Your email address will never be shared by us).
 
 ![](https://ifbt.farm/static/main/images/wiki/register.png?id=1)
 
-* Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
-* Once logged in, you will be prompted to add a farm for the current crop year.
-* If at any time, you decide that this tool is not for you, you can simply delete all your farm years, and then click the "Delete Account" link in the top right of the page.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
+You should see a message like this:
+
+![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
+
+Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
+
+Once logged in, you will be directed to your farm years page and prompted to add a farm for the current crop year.
+
+If at any time, you decide that this tool is not for you, you can simply delete all your farm years, and then click the "Delete Account" link in the top right of the page.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
 #### Add a farm year
 * To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
 * If your farm land lies in disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
