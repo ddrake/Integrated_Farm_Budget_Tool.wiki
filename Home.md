@@ -9,7 +9,8 @@ The Integrated Farm Budget Tool is designed to help conventional grain (corn, so
 * The best time to start budgeting a crop year is in January or early February so you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
 * Point your browser at [ifbt.farm](https://ifbt.farm)
 * Register for free (Your email address will never be shared by us).
-* Once logged in, you will be directed to your dashboard, where you can add a farm for the current crop year.
+* Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
+* Once logged in, you will be prompted to add a farm for the current crop year.
 ### Add a farm year
 * To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
 * If your farm land lies in disconnected regions, you may create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
