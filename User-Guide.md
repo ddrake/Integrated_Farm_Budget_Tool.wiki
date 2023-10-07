@@ -11,6 +11,7 @@ The best time to start budgeting a crop year is in January or early February so 
 Point your browser at [ifbt.farm](https://ifbt.farm)
 
 Register for free (Your email address will never be shared by us).
+
 ![](https://ifbt.farm/static/main/images/wiki/register.png)
 
 * Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
