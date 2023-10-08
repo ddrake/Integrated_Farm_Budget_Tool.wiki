@@ -22,7 +22,7 @@ Check your inbox (and spam) folder for an email verification link.  Click that l
 
 ![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
 
-Once logged in, you will be directed to your farm years page and prompted to add a farm for the current crop year.
+Once logged in, you will be directed to your "Farm Years" page and prompted to add a farm for the current crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/no_farms.png?id=1)
 
