@@ -159,11 +159,11 @@ The sensitivity tables show the effect of changes to price and yield on the farm
 ![](https://ifbt.farm/static/main/images/wiki/sensitivity.png?id=1)
 
 ### Crop Year Phases
-Assuming you've created your Farm Year and updated it to match your farm's information early in the crop year, we can divide the crop year into three phases:
+We can imagine a crop year as evolving in three phases:
 
 #### Decision Phase
 This the period between mid-January and mid-February is a busy time for making decisions that will affect your farm's bottom line.
-Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and choose selections that provide the best trade off between cost and risk.
+Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and make crop insurance selections that provide the best trade off between cost and risk.
 
 #### Post-Decision Phase
 Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.  During this period, you should consider reducing the risk of low harvest prices and/or basis by contracting futures and basis for delivery during or after harvest.
@@ -172,7 +172,7 @@ Once the spring planting is complete, you may wish to update your budget based o
 Once harvest is complete, and if you know the actual revenue and costs for the crop year, you can adjust budget items to reflect the actual outcome and view variances against the baseline budget.  You can continue to add contracts for your grain.
 
 ### More Information / Getting Help
-You may wish to watch some or all of the [tutorial videos](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U), which cover in more detail strategies for using this tool to make the best possible decisions for your farm.
+We highly recommend that you take the time to watch some or all of the [tutorial videos](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U).  These cover in more detail techniques and strategies for using this tool to make the best possible decisions for your farm.
 
 If you ever encounter a 500 response code (Application Error), you can be sure that we've already been notified of the issue, and that it will be solved as soon as possible.  We'll notify you by email when it has been fixed.  If you think you've found a computation error (i.e. incorrect value reported) with this application, please feel free to post an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) with any information that you think might help us to resolve it.  You can also create an issue here if you notice a feature that could be useful is missing from this tool.
 
