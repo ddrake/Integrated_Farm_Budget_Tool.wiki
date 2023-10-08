@@ -77,10 +77,6 @@ The bottom part of this form lets you update your crop insurance choices.  After
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
-Once you've updated all your crops, your Crop Acreage / Crop Insurance list view should look something like this:
-
-![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_done.png?id=1)
-
 In the next step, we'll use the drop-down lists at the bottom of each crop column to select "budgets" which will fill in a reasonable set of yields and cost items to save you time in getting started.
 
 #### Add budgets
@@ -92,7 +88,11 @@ Before selecting a budget for a crop, it's recommended to ensure that the irriga
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_addbudget.png?id=1)
 
-Once you've added your budgets, you can see all their information by navigating to "Yield and Expense Budgets".
+Once you've added your budgets, your Crop Acreage / Crop Insurance list view should look something like this:
+
+![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_done.png?id=1)
+
+You can see all their information by navigating to "Yield and Expense Budgets".
 The top of this list view shows values for expected yields, other revenue items, direct costs and power costs.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmbudgetcrops_list1.png?id=1)
