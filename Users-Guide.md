@@ -62,12 +62,12 @@ In the bottom half of the form, you can keep the default Report settings for now
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_year_update2.png?id=1)
 
-Once you've finished updating your farm-specific data, you can return to the dashboard and click the link 'Crop Acreage/Crop Insurance' (or just click that link in the Dashboard drop-down list in the top navigation bar and go there directly).  Again, you'll notice a lot of zeros.
+Once you've finished updating your farm-specific data, you can return to the dashboard and click the link "Crop Acreage/Crop Insurance" (or just click that link in the Dashboard drop-down list in the top navigation bar and go there directly).  Again, you'll notice a lot of zeros.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list.png?id=1)
 
 #### Update your farm crops
-To update a crop, click the Edit button for a crop at the bottom of the 'Crop Acreage/Crop Insurance' list view.
+To update a crop, click the Edit button for a crop at the bottom of the "Crop Acreage/Crop Insurance" list view.
 
 The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
 
@@ -141,11 +141,13 @@ Here you can edit your corresponding _FSA crops_ with your PLC yields and alloca
 Now that you've set up your farm to your satisfaction, you can view a detailed budget and a set of sensitivity tables for your farm.
 
 #### Detailed Budget
+The Detailed Budget is a complete budget for the farm year that pulls together cost items and other information from the farm crop "budgets" and many other sources.
+ 
 Navigate to "Detailed Budget".  The top part of this report shows a breakdown of your farm's projected revenue and a set of key values used to generate the report.
 
 ![](https://ifbt.farm/static/main/images/wiki/detailed_budget1.png?id=1)
 
-The bottom of this report is your farm's detailed pre-tax cash flow budget.  There are a lot of numbers here, but don't let it overwhelm you.  Start by scrolling down to left section at the bottom of the page to find your farm's projected cash flow for the crop year in thousands of dollars.  It's the difference between Gross Revenue and Total Costs.  These are, in turn, totals of individual computed values.  You look at these values for each crop to get a clearer understanding of the economics of your farm year.
+The bottom of this report is your farm's detailed pre-tax cash flow budget.  There are a lot of numbers here, but don't let it overwhelm you.  Start by scrolling down to left section at the bottom of the page to find your farm's projected cash flow for the crop year in thousands of dollars.  It's the difference between Gross Revenue and Total Costs.  These are, in turn, totals of individual computed values.  You can look at these values for each crop to get a clearer understanding of the economics of your farm year.
 
 To the right of the main budget, you'll see similar breakdowns in units of dollars per bushel and dollars per acre.  If you have double-crop (FAC) soybeans following wheat, you'll see an additional section which combines wheat and double-crop beans.
 
