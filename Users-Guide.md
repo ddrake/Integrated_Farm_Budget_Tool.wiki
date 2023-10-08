@@ -154,9 +154,14 @@ To visualize different price scenarios, you can set the "Price Sensitivity Facto
 Once you've viewed the detailed budget, you'll see a "Set Baseline" button appear on your farm's dashboard.  This takes a snapshot of your current budget for later comparison.  The best time to set the baseline is after you've finalized your selections for allocation of planted acres, crop insurance and title.  Once the baseline budget is set, you'll be able to view a "variance budget" showing the differences between your current (or final) budget and your baseline budget.
 
 #### Sensitivity Tables
-The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector
+The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector.
 
 ![](https://ifbt.farm/static/main/images/wiki/sensitivity.png?id=1)
+
+You can set the increment for basis in the Report Settings section of the Farm Year edit form.  Since this option causes up to 80 additional tables to be generated, it can increase the time to re-load the Sensitivity Tables page.  When you're not exploring different basis scenarios, you can speed things up by setting the basis increment to zero.
+
+#### Time Travel
+With the farm budget tool, you can use the manual model run date in the Report Settings section of the Farm Year edit form to "travel back" to an earlier time in the crop year.  You can review the prices and other information available at that time which motivated your decisions on crop insurance, title and marketing.  This can be useful when at harvest time you find yourself wondering why your current budget's cash flow is different from your baseline.  The main limitation on time travel is that it can't automatically unlock or relock yields or costs so you may want to manually unlock those values before traveling back.  Also note that any form fields you have updated, such as budget costs or assmued basis will not revert to the settings that you had in place at the earlier date. 
 
 ### Crop Year Phases
 We can imagine a crop year as evolving in three phases:
