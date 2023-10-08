@@ -67,6 +67,7 @@ Once you've finished updating your farm-specific data, you can return to the das
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list.png?id=1)
 
 #### Update your farm crops
+To update a crop, click the Edit button for a crop at the bottom of the 'Crop Acreage/Crop Insurance' list view.
 The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
