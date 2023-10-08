@@ -18,7 +18,7 @@ You should see a message like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
 
-Check your inbox (and spam) folder for an email verification link.  Click that link and you'll be automatically logged in.
+Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared.  If and when that happens, you can simply log back in with your username and password.  If you forget your password, you can reset it easily, but you might want to let your browser remember your username and password just in case.
 
 ![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
 
