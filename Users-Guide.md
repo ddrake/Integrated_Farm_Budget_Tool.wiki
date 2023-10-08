@@ -77,7 +77,7 @@ The bottom part of this form lets you update your crop insurance choices.  After
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
-Once you've update all your crops, your Crop Acreage / Crop Insurance list view should look something like this:
+Once you've updated all your crops, your Crop Acreage / Crop Insurance list view should look something like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_done.png?id=1)
 
