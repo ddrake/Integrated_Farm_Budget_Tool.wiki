@@ -68,6 +68,7 @@ Once you've finished updating your farm-specific data, you can return to the das
 
 #### Update your farm crops
 To update a crop, click the Edit button for a crop at the bottom of the 'Crop Acreage/Crop Insurance' list view.
+
 The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
@@ -102,7 +103,9 @@ The bottom of this list view shows values for overhead costs, land rent and cont
 
 #### Customize budgets
 
-Once you've added a budget to a crop, you can edit the individual budget item values as desired, bearing in mind that yields and costs are generally closely correlated, so changes to yields may require corresponding changes to cost items for accuracy.  The "yield variability" value is the percentage of your total non-land cost which varies with yield.  For example, replacement fertilizer is proportional to yield.  It's recommended to leave this value at it default value, unless you want to analyze each cost item for its yield variability and contribution to non-land cost.  You'll usually want to leave "yields final" unchecked until harvest is complete for a crop.  At that time, you should update your farm's yields and your estimate of county yields for the crop.
+Once you've added a budget to a crop, you can edit the individual budget item values as desired, bearing in mind that yields and costs are generally closely correlated, so changes to yields may require corresponding changes to cost items for accuracy.  The "yield variability" value is the percentage of your total non-land cost which varies with yield.  For example, replacement fertilizer is proportional to yield.  It's recommended to leave this value at it default value, unless you want to analyze each cost item for its yield variability and contribution to non-land cost.
+
+You'll usually want to leave "yields final" unchecked until harvest is complete for a crop.  At that time, you should update your farm's yields and your estimate of county yields for the crop.  The yield sensitivity factor will be discussed later on, but for now, leave it at its default setting of 100%.
 
 After customizing a budget, you can reset the values back to the original budget values by re-selecting that budget option.  You can also select a different budget; but doing so will also clear any custom values you may have set.
 
@@ -117,7 +120,7 @@ First, edit each of your market crops to set a default basis for un-marketed gra
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=1)
 
-Next, add any contracts for futures or basis you may have already made for the crop year.
+Then go back into the edit form to add any contracts for futures or basis you may have already made for the crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_create.png?id=1)
 
