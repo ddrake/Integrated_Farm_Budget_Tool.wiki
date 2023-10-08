@@ -156,17 +156,20 @@ Once you've viewed the detailed budget, you'll see a "Set Baseline" button appea
 #### Sensitivity Tables
 The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector
 
-You can also apply individual yield and price sensitivity parameters to each crop and view the results in the detailed budget.
+![](https://ifbt.farm/static/main/images/wiki/sensitivity.png?id=1)
+
+### Crop Year Phases
+Assuming you've created your Farm Year and updated it to match your farm's information early in the crop year, we can divide the crop year into three phases:
 
 #### Decision Phase
-Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and choose selections that provide the best trade off between low costs and low risk to your bottom line.
+This the period between mid-January and mid-February is a busy time for making decisions that will affect your farm's bottom line.
+Using the budget and sensitivity tables, you can test the effect of different crop insurance and title selections on cash flow and choose selections that provide the best trade off between cost and risk.
 
 #### Post-Decision Phase
-Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.
+Once the spring planting is complete, you may wish to update your budget based on your current yield estimates.  This can be done very simply by adjusting the yield factor for each crop.  Adjusting the yield factor up (down) generates an increase (decrease) to a fixed percentage of your non-land costs.  During this period, you should consider reducing the risk of low harvest prices and/or basis by contracting futures and basis for delivery during or after harvest.
 
-Updating your contracted prices and basis as the crop year proceeds will improve revenue estimates.
-
-When the crop year is complete, and if you know the actual revenue and costs for the crop year, you can adjust budget items to reflect the actual outcome and view variances against the baseline budget.
+#### Finalization Phase
+Once harvest is complete, and if you know the actual revenue and costs for the crop year, you can adjust budget items to reflect the actual outcome and view variances against the baseline budget.  You can continue to add contracts for your grain.
 
 ### More Information / Getting Help
 You may wish to watch some or all of the [tutorial videos](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U), which cover in more detail strategies for using this tool to make the best possible decisions for your farm.
