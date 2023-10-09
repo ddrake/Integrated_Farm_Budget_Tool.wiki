@@ -116,11 +116,11 @@ Next, navigate to "Grain Marketing".  You should see something like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_list.png?id=1)
 
-First, edit each of your market crops to set a default basis for un-marketed grain.
+Edit each of your market crops to set a default basis for un-marketed grain.
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=1)
 
-Then go back into the edit form to add any contracts for futures or basis you may have already made for the crop year.
+Also add any contracts for futures or basis you may have already made for the crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_create.png?id=1)
 
