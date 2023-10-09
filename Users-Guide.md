@@ -118,15 +118,19 @@ Next, navigate to "Grain Marketing".  You should see something like this:
 
 Edit each of your market crops to set a default basis for un-marketed grain.
 
-![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=1)
+![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=2)
 
-Also add any contracts for futures or basis you may have already made for the crop year.
+Click "Manage Contracts" on the "Grain Marketing" page to add edit or remove contracts.
+
+![](https://ifbt.farm/static/main/images/wiki/contract_list.png?id=1)
+
+Then add any contracts for futures or basis you may have already made for the crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_create.png?id=1)
 
 Once that's done, your "Grain Marketing" list view might look something like this:
 
-![](https://ifbt.farm/static/main/images/wiki/marketcrop_list_filled.png?id=1)
+![](https://ifbt.farm/static/main/images/wiki/marketcrop_list_filled.png?id=2)
 
 #### Update FSA crops.
 Next, navigate to "Title Elections".  You should see something like this:
