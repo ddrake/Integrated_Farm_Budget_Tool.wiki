@@ -2,7 +2,7 @@
 ### About IFBT
 ![](https://ifbt.farm/static/main/images/wiki/corn.png)
 
-The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make good decisions with their selections on _Title_ (government program), _Crop Insurance_ and _Grain Marketing_ by minimizing risk while maximizing projected cash flow.  It tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
+The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make good decisions on x on _Title_ (government program) and _Crop Insurance_ selections and _Grain Marketing_ by minimizing risk while maximizing projected cash flow.  It tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
 
 ### Getting Started
 #### Register
