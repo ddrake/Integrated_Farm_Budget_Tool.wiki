@@ -6,7 +6,7 @@ The Integrated Farm Budget Tool is designed to help farmers growing conventional
 
 ### Getting Started
 #### Register
-The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website), for more information on this process.
+The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website), for information on this process and status updates as they become available.
 
 To get started, point your browser at [ifbt.farm](https://ifbt.farm)
 
@@ -36,7 +36,7 @@ To add a farm for the current crop year, simply specify a farm name, your state,
 
 If your farm land lies in remotely disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
 
-If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states covering.
+If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states covering 98% of U.S corn and wheat production and 99% of U.S. soybean production.
 
 Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated _FSA Crop_, one of Corn, Beans or Wheat, is created.
 
@@ -44,13 +44,13 @@ After creating your farm you'll be returned to your Farm Years page.
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_years.png?id=1)
 
-Next, click on the Dashboard link for your new farm.  The Dashboard provides easy access to all your input data and outputs.  We'll need to input some data before the outputs will be useful.
+Next, click on the Dashboard link for your new farm.  The Dashboard provides easy access to all your input data and outputs.  The Dashboard links are duplicated in the top navigation bar for convenience.  Next we'll begin to input some data specific to your farm operation so that the outputs (Detailed Budget and Sensitivity Tables) will be useful.
 
 ![](https://ifbt.farm/static/main/images/wiki/dashboard.png?id=1)
 
 #### View and Update your Farm Year Details
 
-If you click on your Farm Year Details, you may notice that there are quite a few zero values on the detail view.  You'll want to update the values here as accurately as you can.  If you're not sure about some of the amounts, you can enter estimates at first, then fine tune by re-editing the details later.
+If you click on your Farm Year Details, you may notice that there are quite a few zero values on the detail view.  You'll want to update the values here as accurately as you can.  If you're not sure about some of the amounts, you can enter estimates at first, then fine tune by re-editing these details later.
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_year_details.png?id=1)
 
@@ -70,7 +70,7 @@ Once you've finished updating your farm-specific data, you can return to the das
 #### Update your farm crops
 To update a crop, click the Edit button for a crop at the bottom of the "Crop Acreage/Crop Insurance" list view.
 
-The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero.
+The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero and they won't appear in the output pages (Detailed Budget and Sensitivity Tables).
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
 
@@ -81,11 +81,9 @@ The bottom part of this form lets you update your crop insurance choices.  After
 In the next step, we'll use the drop-down lists at the bottom of each crop column to select "budgets" which will fill in a reasonable set of yields and cost items to save you time in getting started.
 
 #### Add budgets
-A set of about 261 pre-defined crop-specific budgets are defined for the application each year.  Data from public and government sources are collected and assembled into a consistent format and released over a period from January to April of the crop year.
+A set of about 261 pre-defined crop-specific budgets are available to the application each year.  Data from public and government sources are collected, assembled into a consistent format and released over a period from January to April of the crop year.  Key properties of these budgets are the yields and the land rent costs.  It's recommended to select a budget for each crop from a comparable region whose yields and rents match those of your county fairly closely.
 
-Key properties of these budgets are the yields and the land rent costs.  It's recommended to select a budget for each crop from a comparable region whose yields and rents match those of your county fairly closely.  Selecting a budget creates a copy of the original budget linked to your crop which brings in yields and a large number of cost items.
-
-Before selecting a budget for a crop, it's recommended to ensure that the irrigated status for your crop is set correctly.  The available budgets are filtered based on that irrigated status to simplify budget selection.  You will want to add a "budget" for any crop for which you have title acreage (PLC or ARC-CO) -- even if you've set the acres to zero because you don't intend to plant the crop.
+Before selecting a budget for a crop, it's recommended to ensure that the irrigated status for your crop is set correctly.  The available budgets are filtered based on that irrigated status to simplify budget selection.  You will want to add a "budget" for any crop for which you have title (PLC or ARC-CO) base acreage -- even if you've set the acres to zero because you don't intend to plant the crop.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_addbudget.png?id=1)
 
@@ -93,7 +91,7 @@ Once you've added your budgets, your Crop Acreage / Crop Insurance list view sho
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_done.png?id=1)
 
-You can see all their information by navigating to "Yield and Expense Budgets".
+You can see all the budget cost and yield information by navigating to "Yield and Expense Budgets".
 The top of this list view shows values for expected yields, other revenue items, direct costs and power costs.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmbudgetcrops_list1.png?id=1)
@@ -106,26 +104,27 @@ The bottom of this list view shows values for overhead costs, land rent and cont
 
 Once you've added a budget to a crop, you can edit the individual budget item values as desired, bearing in mind that yields and costs are generally closely correlated, so changes to yields may require corresponding changes to cost items for accuracy.  The "yield variability" value is the percentage of your total non-land cost which varies with yield.  For example, replacement fertilizer is proportional to yield.  It's recommended to leave this value at it default value, unless you want to analyze each cost item for its yield variability and contribution to non-land cost.
 
-You'll usually want to leave "yields final" unchecked until harvest is complete for a crop.  At that time, you should update your farm's yields and your estimate of county yields for the crop.  The yield sensitivity factor will be discussed later on, but for now, leave it at its default setting of 100%.
+You'll usually want to leave "yields final" unchecked until harvest is complete for a crop.  At that time, you should update your farm's yields and your estimate of county yields for the crop and check this box.  The yield sensitivity factor will be discussed later on, but for now, leave it at its default setting of 100%.
 
-After customizing a budget, you can reset the values back to the original budget values by re-selecting that budget option.  You can also select a different budget; but doing so will also clear any custom values you may have set.
+After customizing a budget, you can reset the values back to the original budget values by re-selecting that budget option.  You can also select a different budget.  Both of these actions will clear any custom values you may have set and replace them with the budget defaults.
 
 #### Update Market crops
 
-If you've made it this far, reward yourself with a hot cup of coffee -- or maybe something stronger ;-).  Your'e almost there!
+If you've made it this far, reward yourself with a hot cup of coffee -- or maybe something stronger ;-).  Your'e on the home stretch!
+
 Next, navigate to "Grain Marketing".  You should see something like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_list1.png?id=1)
 
-Edit each of your market crops to set a default basis for un-marketed grain.
+Edit each of your market crops to set a default basis for un-marketed grain.  Leave the "Price Sensitivity Factor" set at 100% for each crop for now.
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=2)
 
-Click "Manage Contracts" on the "Grain Marketing" page to add edit or remove contracts.
+Click "Manage Contracts" on the "Grain Marketing" page to see a link for adding a contract for the market crop.  Once you've entered a contract, a table of contracts will appear with the contract details and edit and delete links for each contract.
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_list.png?id=1)
 
-Then add any contracts for futures or basis you may have already made for the crop year.
+Add any contracts for futures or basis you may have already made for the crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_create.png?id=1)
 
@@ -165,11 +164,19 @@ To visualize different price scenarios, you can set the "Price Sensitivity Facto
 Once you've viewed the detailed budget, you'll see a "Set Baseline" button appear on your farm's dashboard.  This takes a snapshot of your current budget for later comparison.  The best time to set the baseline is after you've finalized your selections for allocation of planted acres, crop insurance and title.  Once the baseline budget is set, you'll be able to view a "variance budget" showing the differences between your current (or final) budget and your baseline budget.
 
 #### Sensitivity Tables
-The sensitivity tables show the effect of changes to price and yield on the farm's revenue, cost, title, crop insurance indemnity and overall farm profit under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector.
+
+Clicking the "Sensitivity Tables" link, generates a set of up to 130 tables which can be displayed using the controls at the top of the page.
+ Each table shows the effects of changes to price, yield to 
+
+* A "Type", one of the following metrics: Revenue, Cost, Title, Crop insurance indemnity and pre-tax Cash flow,
+* A "Crop": whole farm, specific crop, or a wheat/dc beans enterprise,
+* An increment to the basis you've set for uncontracted grain,
+
+under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector.
+
+You can set the increment for basis in the Report Settings section of the Farm Year edit form.  Since this option causes up to 80 additional tables to be generated, it increases the time to load the Sensitivity Tables page.  If your internet connection is not too fast, you may want to turn off the generation of these tables when not exploring different basis scenarios; you can do this by setting the basis increment to zero.
 
 ![](https://ifbt.farm/static/main/images/wiki/sensitivity.png?id=1)
-
-You can set the increment for basis in the Report Settings section of the Farm Year edit form.  Since this option causes up to 80 additional tables to be generated, it can increase the time to re-load the Sensitivity Tables page.  When you're not exploring different basis scenarios, you can speed things up by setting the basis increment to zero.
 
 #### Time Travel
 With the farm budget tool, you can use the manual model run date in the Report Settings section of the Farm Year edit form to "travel back" to an earlier time in the crop year.  You can review the prices and other information available at that time which motivated your decisions on crop insurance, title and marketing.  This can be useful when at harvest time you find yourself wondering why your current budget's cash flow is different from your baseline.  The main limitation on time travel is that it can't automatically unlock or relock yields or costs so you may want to manually unlock those values before traveling back.  Also note that any form fields you have updated, such as budget costs or assmued basis will not revert to the settings that you had in place at the earlier date. 
