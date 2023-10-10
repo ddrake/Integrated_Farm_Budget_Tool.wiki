@@ -6,7 +6,7 @@ The Integrated Farm Budget Tool is designed to help farmers growing conventional
 
 ### Getting Started
 #### Register
-The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website), for information on this process and status updates as they become available.
+The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website) for information on this process and status updates as they become available.
 
 To get started, point your browser at [ifbt.farm](https://ifbt.farm)
 
