@@ -2,13 +2,13 @@
 ### About IFBT
 ![](https://ifbt.farm/static/main/images/wiki/corn.png)
 
-The Integrated Farm Budget Tool is designed to help conventional grain (corn, soybeans, wheat) farmers make good decisions on _Title_ (government program) and _Crop Insurance_ selections as well as _Crop Acreage Allocation_ and _Grain Marketing_ by minimizing downside risk to their projected cash flow.  It tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
+The Integrated Farm Budget Tool is designed to help farmers growing conventional grain (corn, soybeans, wheat) crops make good decisions on _Title_ (government program) and _Crop Insurance_ selections, _Crop Acreage Allocation_ and _Grain Marketing_ by visualizing and managing downside risk to their projected cash flow.  It tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
 
 ### Getting Started
 #### Register
-The best time to start budgeting a crop year is in January or early February so that you can start to make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. Note that crop insurance premiums computed before the end of the projected price discovery (late February for corn and soybeans in many counties) are rough estimates based on the previous year’s price volatility and the current harvest futures price.  These estimates are updated as the final values become known.
+The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website), for more information on this process.
 
-Point your browser at [ifbt.farm](https://ifbt.farm)
+To get started, point your browser at [ifbt.farm](https://ifbt.farm)
 
 Register for free (Your email address will never be shared by us).
 
@@ -18,7 +18,8 @@ You should see a message like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
 
-Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared.  If and when that happens, you can simply log back in with your username and password.  If you forget your password, you can reset it easily, but you might want to let your browser remember your username and password just in case.
+Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared.  If and when that happens, you can simply log back in with your username and password.  If you forget your password, you can reset it easily.  If you forget your username,
+click the "Help" link in the header of the website, post a message with the location and name of one of your farm years, and we'll email your username to you.  To make it easy on yourself, you might want to let your browser remember your username and password.
 
 ![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
 
@@ -26,7 +27,7 @@ Once logged in, you will be directed to your "Farm Years" page and prompted to a
 
 ![](https://ifbt.farm/static/main/images/wiki/no_farms.png?id=1)
 
-If at any time, you decide that this tool is not for you, you can simply *delete all your farm years*, and then click the "Delete Account" link in the top right of the page.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
+If at any time, you decide that this tool is not for you, you can simply *delete all your farm years*, and then click the "Delete Account" link in the right of the header.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
 
 #### Add a farm year
 To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
@@ -35,7 +36,7 @@ To add a farm for the current crop year, simply specify a farm name, your state,
 
 If your farm land lies in remotely disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
 
-If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states.
+If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states covering.
 
 Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated _FSA Crop_, one of Corn, Beans or Wheat, is created.
 
