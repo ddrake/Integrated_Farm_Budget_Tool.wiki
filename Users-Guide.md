@@ -18,8 +18,10 @@ You should see a message like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
 
-Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared.  If and when that happens, you can simply log back in with your username and password.  If you forget your password, you can reset it easily.  If you forget your username,
-click the "Help" link in the header of the website, post a message with the location and name of one of your farm years, and we'll email your username to you.  To make it easy on yourself, you might want to let your browser remember your username and password.
+Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared (e.g. if you log out or clear cookies for our site.  If and when that happens, you can simply log back in with your username and password.
+
+If you forget your password and/or username, you can reset your password by clicking the “Forgot username or password” link on the login form and inputting your email.  You will then receive an email that reminds you of your username and contains a password reset link.  If you click that link, you’ll be taken to a form where you can enter a new password.  After doing this, you’ll be able to login with the new password.
+To make it easy on yourself, you might want to let your browser remember your username and password.
 
 ![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
 
