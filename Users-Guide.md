@@ -122,7 +122,9 @@ Edit each of your market crops to set a default basis for un-marketed grain.  Le
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_update.png?id=2)
 
-Click "Manage Contracts" on the "Grain Marketing" page to see a link for adding a contract for the market crop.  Once you've entered a contract, a table of contracts will appear with the contract details and edit and delete links for each contract.
+Click "Manage Contracts" on the "Grain Marketing" page to see a link for adding a contract for the market crop.  Once you've entered a contract, a table of contracts will appear with the contract details and edit and delete links for each contract.  The contract date and bushels fields are required, and you'll usually want to also enter a basis price, a futures price or both.
+
+You may also wish to enter a sequence of _planned_ contracts to be executed in the future, e.g. 20,000 bushels of corn each month beginning on February 15.  In this case, you don't know the futures or basis price yet, so leave them both blank.  When the planned contract date comes around, you can add pricing and other information and modify the contract date and/or bushels -- or simply delete that contract if you decide not to excecute it.  
 
 ![](https://ifbt.farm/static/main/images/wiki/contract_list.png?id=1)
 
