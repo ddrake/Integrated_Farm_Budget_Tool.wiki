@@ -13,7 +13,7 @@ The tool tracks relevant harvest futures prices and computes estimates for crop 
 
 ### Getting Started
 #### Register
-The best time to start budgeting a crop year is in early January so that you can get comfortable using this tool to help make decisions on crop insurance and title during the crop insurance and title decision periods for your county.  You may also wish to begin to contract price and basis for a portion of your expected crop or input a sequence of planned contract amounts spread out over several months.
+The best time to start budgeting a crop year is in early January so that you can get comfortable using this tool to help make decisions on crop insurance and title during the crop insurance and title decision periods for your county.  You may also wish to begin to contract futures price and/or basis for a portion of your expected crop or input a sequence of planned contract amounts spread out over several months.
 
 As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website) for information on this process and status updates as they become available.
 
