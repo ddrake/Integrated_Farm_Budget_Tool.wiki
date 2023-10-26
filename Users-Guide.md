@@ -2,11 +2,11 @@
 ### About IFBT
 ![](https://ifbt.farm/static/main/images/wiki/corn.png)
 
-The Integrated Farm Budget Tool is designed to help farmers growing conventional grain (corn, soybeans, wheat) crops with three main features:
+The Integrated Farm Budget Tool is designed to help farmers growing conventional grain (corn, soybeans, wheat) crops with budgeting and decision-making. Three key features are:
 
-1. A Detailed Budget can be quickly constructed for a crop year, without requiring a user to perform a detailed cost analysis.  The detailed budget combines revenue items such as contracted and uncontracted grain with cost items to compute a pre-tax cash flow value for the farm,
+1. A Detailed Budget can be quickly constructed for a crop year, without requiring a user to perform a detailed cost analysis.  The detailed budget combines revenue items such as contracted and uncontracted grain, crop insurance indemnity and title payments with cost items including crop insurance premiums and owned/rented land costs to compute a pre-tax cash flow value for the farm,
 which is broken down by crop and presented in units of thousand dollars per acre (\$ 000/ac), dollars per acre (\$ /ac) and dollars per bushel (\$ /bu).
-2. Sensitivity tables allow a user to visulize the effects of crop yield, futures price and basis on their cash flow under a number of different scenarios at once.  This can help a user make good decisions on _Title_ (government program) and _Crop Insurance_ selections, _Crop Acreage Allocation_ and _Grain Marketing_ by visualizing and managing risk to their projected cash flow.
+2. Sensitivity tables allow a user to visualize the effects of crop yield, futures price and basis on their cash flow under a number of different scenarios at once.  This can help a user make good decisions on _Title_ (government program) and _Crop Insurance_ selections, _Crop Acreage Allocation_ and _Grain Marketing_ by managing risk to their projected cash flow.
 3. Grain contracts for futures price and/or basis can be easily managed. 
 
 The tool tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
