@@ -109,12 +109,12 @@ After viewing "Sensitivity tables", to be discussed below, you may wish to chang
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
-In the next step, we'll use the drop-down lists at the bottom of each crop column to select "budgets" which will fill in a reasonable set of yields and cost items to save you time in getting started.
+In the next step, we'll return to the "Crop Acreage/Crop Insurance" page, and use the drop-down lists at the bottom of each crop column to select "budgets" which will fill in a reasonable set of yields and cost items to save you time in getting started.
 
 #### Add budgets
 A set of about 261 pre-defined crop-specific budgets are available to the application each year.  Data from public and government sources are collected, assembled into a consistent format and released over a period from January to April of the crop year.  Key properties of these budgets are the yields and the land rent costs.  It's recommended to select a budget for each crop from a comparable region whose yields and rents match those of your county fairly closely.
 
-Before selecting a budget for a crop, it's recommended to ensure that the irrigated status for your crop is set correctly.  The available budgets are filtered based on that irrigated status to simplify budget selection.  You will want to add a "budget" for any crop for which you have title (PLC or ARC-CO) base acreage -- even if you've set the acres to zero because you don't intend to plant the crop.
+The available budgets are filtered based on irrigated status to simplify budget selection.  You will want to add a "budget" for any crop for which you have title (PLC or ARC-CO) base acreage -- even if you've set planted acres to zero because you don't intend to plant the crop.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_addbudget.png?id=1)
 
