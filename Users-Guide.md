@@ -2,11 +2,20 @@
 ### About IFBT
 ![](https://ifbt.farm/static/main/images/wiki/corn.png)
 
-The Integrated Farm Budget Tool is designed to help farmers growing conventional grain (corn, soybeans, wheat) crops make good decisions on _Title_ (government program) and _Crop Insurance_ selections, _Crop Acreage Allocation_ and _Grain Marketing_ by visualizing and managing downside risk to their projected cash flow.  It tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
+The Integrated Farm Budget Tool is designed to help farmers growing conventional grain (corn, soybeans, wheat) crops with three main features:
+
+1. A Detailed Budget can be quickly constructed for a crop year, without requiring a user to perform a detailed cost analysis.  The detailed budget combines revenue items such as contracted and uncontracted grain with cost items to compute a pre-tax cash flow value for the farm,
+which is broken down by crop and presented in units of thousand dollars per acre (\$ 000/ac), dollars per acre (\$ /ac) and dollars per bushel (\$ /bu).
+2. Sensitivity tables allow a user to visulize the effects of crop yield, futures price and basis on their cash flow under a number of different scenarios at once.  This can help a user make good decisions on _Title_ (government program) and _Crop Insurance_ selections, _Crop Acreage Allocation_ and _Grain Marketing_ by visualizing and managing risk to their projected cash flow.
+3. Grain contracts for futures price and/or basis can be easily managed. 
+
+The tool tracks relevant harvest futures prices and computes estimates for crop insurance premiums and indemnities as well as title payment under arbitrary price/yield scenarios.
 
 ### Getting Started
 #### Register
-The best time to start budgeting a crop year is in January or early February so that you can get comfortable using this tool to help make decisions on crop insurance and title in February and March and begin to contract price and basis for a portion of your expected crop. As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website) for information on this process and status updates as they become available.
+The best time to start budgeting a crop year is in early January so that you can get comfortable using this tool to help make decisions on crop insurance and title during the crop insurance and title decision periods for your county.  You may also wish to begin to contract price and basis for a portion of your expected crop or input a sequence of planned contract amounts spread out over several months.
+
+As information for the crop year is released by key outside sources, IFBT's estimates of crop insurance premiums and indemnities, ARC-CO and PLC title payments and region-specific costs and yields will become more and more accurate.  See the [Status Page](https://ifbt.farm/status) (link in the footer of the website) for information on this process and status updates as they become available.
 
 To get started, point your browser at [ifbt.farm](https://ifbt.farm)
 
@@ -18,10 +27,9 @@ You should see a message like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
 
-Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared (e.g. if you log out or clear cookies for our site.  If and when that happens, you can simply log back in with your username and password.
+Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared (e.g. if you log out or clear the session cookie for our site from that browser's cache.  If and when that happens, you can simply log back in to your account with your username and password.
 
-If you forget your password and/or username, you can reset your password by clicking the “Forgot username or password” link on the login form and inputting your email.  You will then receive an email that reminds you of your username and contains a password reset link.  If you click that link, you’ll be taken to a form where you can enter a new password.  After doing this, you’ll be able to login with the new password.
-To make it easy on yourself, you might want to let your browser remember your username and password.
+If you forget your password and/or username, you can reset your password by clicking the "Forgot username or password" link on the login form and inputting the email address you used to register.  You will then receive an email that reminds you of your username and contains a password reset link.  If you click that link, you’ll be taken to a form where you can enter a new password.  After doing this, you’ll be able to login with your username and new password.
 
 ![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
 
@@ -29,24 +37,24 @@ Once logged in, you will be directed to your "Farm Years" page and prompted to a
 
 ![](https://ifbt.farm/static/main/images/wiki/no_farms.png?id=1)
 
-If at any time, you decide that this tool is not for you, you can simply *delete all your farm years*, and then click the "Delete Account" link in the right of the header.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/).
+If at any time, you decide that this tool is not for you, you can simply *delete all your farm years*, and then click the "Delete Account" link in the right of the header.  Once that is done, none of your information will remain in our system.  For more on this, see our [Privacy Policy](https://ifbt.farm/privacy/) (link in the footer of the website).
 
 #### Add a farm year
 To add a farm for the current crop year, simply specify a farm name, your state, and your _primary_ county (the county where most of your farming is done).
 
 ![](https://ifbt.farm/static/main/images/wiki/create_farm_year.png?id=1)
 
-If your farm land lies in remotely disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that no aggregation is currently performed across different farms.
+If your farm land lies in remotely disconnected regions, you may wish to create more than one farm.  You can have up to ten farms for a given crop year, but note that farm years are independent of each other, that is, no aggregation is currently performed across different farms or crop years.
 
 If your state or county is [not supported](Unsupported-states-and-counties), it's likely that your county has no RMA-insurable commodity grain crops (i.e. corn, wheat, soybeans). If that is not the case, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) which describes your grain farm operation.  We currently support most counties in 33 states covering 98% of U.S corn and wheat production and 99% of U.S. soybean production.
 
-Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated _FSA Crop_, one of Corn, Beans or Wheat, is created.
+Adding a farm automatically adds the set of _Farm crops_ which can be insured by the USDA Risk Management Agency (RMA).  These are "Corn", "FS Beans", "DC Beans", "Winter Wheat" and "Spring Wheat".  For each of these, an associated _Market crop_, which has a futures price, is created.  For each Market Crop, an associated _FSA Crop_, one of Corn, Beans or Wheat, is created.
 
 After creating your farm you'll be returned to your Farm Years page.
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_years.png?id=1)
 
-Next, click on the Dashboard link for your new farm.  The Dashboard provides easy access to all your input data and outputs.  The Dashboard links are duplicated in the top navigation bar for convenience.  Next we'll begin to input some data specific to your farm operation so that the outputs (Detailed Budget and Sensitivity Tables) will be useful.
+Click on the Dashboard link for your new farm.  The Dashboard provides easy access to all your input data and outputs.  The Dashboard links are duplicated in the top navigation bar for convenience.  Next we'll begin to input some data specific to your farm operation so that the outputs (Detailed Budget and Sensitivity Tables) will be useful.
 
 ![](https://ifbt.farm/static/main/images/wiki/dashboard.png?id=1)
 
@@ -57,11 +65,21 @@ If you click on your Farm Year Details, you may notice that there are quite a fe
 ![](https://ifbt.farm/static/main/images/wiki/farm_year_details.png?id=1)
 
 Click the Edit button at the bottom of the page to update specific information about your farm, which will be included in your budget.
-Most of the fields in the top of the form will need to be updated to accurately reflect your farm business.
+Most of the fields in the top of the form will need to be updated to accurately reflect your farm business.  A few of the form fields might need additional clarification:
+
+- "Land Repairs" includes the average annual cost of field tile, waterways, terraces, and maintaining fence rows.
+- Rented acres are split between "Straight Cash Rent Acres" and "Variable Rent Acres".  The current trend in farmland rent is away from straight cash rent toward some sort of variable rent.  This is implemented in our application as follows:  A per-acre baseline farm revenue is defined for each crop as the product of the "RMA projected price" and a "Variable Rent Baseline Yield" agreed on by the tenant and landlord before spring crops are planted (this might be a five year average yield, for example).  The actual crop revenue is the product of the actual average farm yield for the current year's crop and the "RMA harvest price".  The base "Rented land cost" is then multiplied by the ratio of the actual crop revenue to the baseline crop revenue.  This is then capped by "Variable rent cap/floor percentage" so that the final per acre rent cannot fall below `(1 - cap/floor %) * base rent` or exeed `(1 + cap/floor %) * base rent`.  We will see later where to input the "Variable Rent Baseline Yield" and base "Rented Land Cost".
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_year_update1.png?id=1)
 
-In the bottom half of the form, you can keep the default Report settings for now.  They'll be discussed later in this guide.
+In the bottom half of the form, you will see "Non-grain revenue and Expense", "Farm level title settings" and "Report controls".
+- The "Other non-grain revenue/expenses" fields provide places to enter estimated revenue and expense values for the total of all other enterprises not related to the RMA-insured farm crops.  For example, this could include livestock or organic/specialty crop enterprises.
+- "Eligible entities for FSA cap" refers to the cap on total PLC and ARC-CO payments to the farm in a given year.  There is currently a cap of $125,000 for each eligible entity.
+- "Estimated Sequestration percent" refers to the sequestration tax rate applied to total PLC and ARC-CO payments prior to applying the cap.  The actual value can change from year to year, but the default value should be a pretty good estimate.
+- The "Model Run Date Manual?" / "Manual Model Run Date" fields are used to allow a limited time travel to an earlier point in the crop year.  This is discussed in more detail below.
+- The "Basis increment for sensitivity" field controls the increments to the "Assumed basis for new" value (discussed later) for basis sensitivity in the context of the Sensitivity table.
+
+You can keep the default "Report controls" settings for now.  They'll be discussed later in this guide.
 
 ![](https://ifbt.farm/static/main/images/wiki/farm_year_update2.png?id=1)
 
@@ -72,11 +90,22 @@ Once you've finished updating your farm-specific data, you can return to the das
 #### Update your farm crops
 To update a crop, click the Edit button for a crop at the bottom of the "Crop Acreage/Crop Insurance" list view.
 
-The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  You may need to ask your crop insurance agent to provide you with some of these values.   It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want to included in your crop plan, simply leave their planted acres set to zero and they won't appear in the output pages (Detailed Budget and Sensitivity Tables).
+The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  These are:
+- Rate Yield (typically about 90% of your five-year average yield for the crop)
+- Adjusted Yield (typically about 90% of your five-year average yield for the crop)
+- Use TA? (typically checked) - this indicates whether trend adjustment was used to compute Approved Yield.
+- Use YE? (typically checked) - this indicates whether yield exclusion was used to compute Approved Yield.
+- Approved Yield (typically close to the five-year average yield for the crop)
+
+Your crop insurance agent should be able to provide you with the exact values for these.
+
+It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want included in your crop plan, simply leave their planted acres set to zero and they won't appear in the output pages (Detailed Budget and Sensitivity Tables).
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
 
-The bottom part of this form lets you update your crop insurance choices.  After viewing "sensitivity tables", to be discussed below, you may wish to change some of these settings and compare outcomes under a range of possible yields and harvest prices.
+The bottom part of this form lets you update your crop insurance choices (selections).  Our application currently supports only the Enterprise Unit for Farm-based coverage.  County-based (Area) coverage is supported, as are County-based enhancements SCO and ECO.  Reasonable choices to get started with might be "Coverage Type": Farm, "Product Type": RP, "Base Coverage Level": 75% or 80% and no SCO or ECO.  The [video tutorial sequence](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U) describes these choices in more detail.
+
+After viewing "Sensitivity tables", to be discussed below, you may wish to change some of these settings and see the effects of these changes to cash flow under a range of possible yields and harvest prices.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
