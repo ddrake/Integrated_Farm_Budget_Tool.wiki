@@ -103,7 +103,7 @@ It's especially important to specify whether or not a crop is (primarily) irriga
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update1.png?id=1)
 
-The bottom part of this form lets you update your crop insurance choices (selections).  Our application currently supports only the Enterprise Unit for Farm-based coverage.  County-based (Area) coverage is supported, as are County-based enhancements SCO and ECO.  Reasonable choices to get started with might be "Coverage Type": Farm, "Product Type": RP, "Base Coverage Level": 75% or 80% and no SCO or ECO.  The [video tutorial sequence](https://www.youtube.com/playlist?list=PLtK9WRr4peUo7E8guq2992McdADixAh1U) describes these choices in more detail.
+The bottom part of this form lets you update your crop insurance choices (selections).  Our application currently supports only the Enterprise Unit for Farm-based coverage.  County-based (Area) coverage is supported, as are County-based enhancements SCO and ECO.  Reasonable choices to get started with might be "Coverage Type": Farm, "Product Type": RP, "Base Coverage Level": 75% or 80% and no SCO or ECO.  [Video Tutorial 6](https://www.youtube.com/watch?v=Qy8IH09Huvo&list=PLtK9WRr4peUo7E8guq2992McdADixAh1U&index=6&pp=gAQBiAQB) and [Video Tutorial 17](https://www.youtube.com/watch?v=4JKERvuh9vU&list=PLtK9WRr4peUo7E8guq2992McdADixAh1U&index=18&t=2s&pp=gAQBiAQB) describe these choices in more detail.
 
 After viewing "Sensitivity tables", to be discussed below, you may wish to change some of these settings and see the effects of these changes to cash flow under a range of possible yields and harvest prices.
 
@@ -121,6 +121,9 @@ The available budgets are filtered based on irrigated status to simplify budget 
 Once you've added your budgets, your Crop Acreage / Crop Insurance list view should look something like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_list_done.png?id=1)
+
+If you're curious about the source and authors of the university budget that a selected budget was based on,
+click the "Budget Source" link below the budget selector and look for the entry highlighted in yellow.
 
 You can see all the budget cost and yield information by navigating to "Yield and Expense Budgets".
 The top of this list view shows values for expected yields, other revenue items, direct costs and power costs.
