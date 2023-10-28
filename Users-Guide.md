@@ -168,6 +168,8 @@ Once that's done, your "Grain Marketing" list view might look something like thi
 
 ![](https://ifbt.farm/static/main/images/wiki/marketcrop_list_filled1.png?id=2)
 
+You can print grain contracts to PDF or CSV format. PDF is a good choice if the report format suits your needs.  If, however, you would like the contracts sorted differently, say by delivery start date, you can download and save in CSV format, which will load easily in any spreadsheet.  There you can sort, add totals or other formulas as needed.
+
 #### Update FSA crops.
 Next, navigate to "Title Elections".  You should see something like this:
 
@@ -197,7 +199,7 @@ To see what your detailed budget would look like under different yield scenarios
 
 To visualize different price scenarios, you can set the "Price Sensitivity Factor" for any of your market crops on the "Edit market crop" form accessed through the "Grain Marketing" list view.
 
-Once you've viewed the detailed budget, you'll see a "Set Baseline" button appear on your farm's dashboard.  This takes a snapshot of your current budget for later comparison.  The best time to set the baseline is after you've finalized your selections for allocation of planted acres, crop insurance and title.  Once the baseline budget is set, you'll be able to view a "variance budget" showing the differences between your current (or final) budget and your baseline budget.
+Once you've viewed the detailed budget, you'll see a "Set Baseline" button appear on your farm's dashboard.  This takes a snapshot of your current budget for later comparison.  The best time to set the baseline is after you've finalized your selections for allocation of planted acres, crop insurance and title.  Once the baseline budget is set, you'll be able to view a "variance budget" showing the differences between your current (or final) budget and your baseline budget.  Clicking the "Print" button generates a PDF file which can be saved or printed.
 
 #### Sensitivity Tables
 
@@ -210,7 +212,7 @@ Clicking the "Sensitivity Tables" link, generates a set of up to 130 tables whic
 
 under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector.
 
-You can set the increment for basis in the Report Settings section of the Farm Year edit form.  Since this option causes up to 80 additional tables to be generated, it increases the time to load the Sensitivity Tables page.  If your internet connection is not too fast, you may want to turn off the generation of these tables when not exploring different basis scenarios; you can do this by setting the basis increment to zero.
+You can set the increment for basis in the Report Settings section of the Farm Year edit form.  Since this option causes up to 80 additional tables to be generated, it increases the time to load the Sensitivity Tables page.  If your internet connection is not too fast, you may want to turn off the generation of these tables when not exploring different basis scenarios; you can do this by setting the basis increment to zero.  Clicking the "Print" button generates a PDF file which can be saved or printed.
 
 ![](https://ifbt.farm/static/main/images/wiki/sensitivity.png?id=1)
 
