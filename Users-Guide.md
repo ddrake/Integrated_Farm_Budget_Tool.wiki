@@ -237,6 +237,9 @@ We highly recommend that you take the time to watch some or all of the [tutorial
 
 If you ever encounter a 500 response code (Application Error), you can be sure that we've already been notified of the issue, and that it will be solved as soon as possible.  We'll notify you by email when it has been fixed.  If you think you've found a computation error (i.e. incorrect value reported) with this application, please feel free to post an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues) with any information that you think might help us to resolve it.  You can also create an issue here if you notice a feature that could be useful is missing from this tool.
 
+If some part of a page that used to look and function OK suddenly looks peculiar or stops working correctly, clearing your browser's cached data for the ifbt.farm site may fix the issue.  In general, browser caching helps speed up your interactions with a site by retaining previously downloaded images, scripts and styles.  However, if you happen to be using the application in the same time frame an application update is made by the site developers, you may receive only part of the update, because your browser is still using cached styles and scripts.  This can result in temporary glitchy behavior.
+
 For general questions on using the tool, try posting to the [Discussions](https://github.com/ddrake/Integrated_Farm_Budget_Tool/discussions) forum, or if you're already an expert, consider contributing to the project by answering questions asked by newcomers.
 
+### Thanks
 We're grateful for the [help and data contributions by others](Thanks).
