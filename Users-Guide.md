@@ -206,8 +206,8 @@ Once you've viewed the detailed budget, you'll see a "Set Baseline" button appea
 Clicking the "Sensitivity Tables" link, generates a set of up to 130 tables which can be displayed using the controls at the top of the page.
  Each table shows the effects of changes to price, yield to 
 
-* A "Type", one of the following metrics: Revenue, Cost, Title, Crop insurance indemnity and pre-tax Cash flow,
-* A "Crop": whole farm, specific crop, or a wheat/dc beans enterprise,
+* A "Type", one of the following metrics: Revenue, Cost, Title, Crop insurance indemnity, or pre-tax Cash flow,
+* A "Crop": whole farm, specific crop, or a Wheat/DC beans enterprise,
 * An increment to the basis you've set for uncontracted grain,
 
 under the assumption that changes to price and yield affect all crops proportionally.  This is a powerful tool that gives you insight into your farm's profitablity under a wide range of price/yield scenarios.  For cash flow and revenue, a basis selector.
