@@ -175,7 +175,7 @@ Next, navigate to "Title Elections".  You should see something like this:
 
 ![](https://ifbt.farm/static/main/images/wiki/fsacrop_list.png?id=1)
 
-Here you can edit your corresponding _FSA crops_ with your PLC yields and allocate your base acres between PLC and ARC-CO.  If you don't know your farm's PLC yields or base acres for each crop, your local FSA agent should be able to provide these.
+Here you can edit your corresponding _FSA crops_ with your PLC yields and allocate your base acres between PLC and ARC-CO.  If you don't know your farm's PLC yields or base acres for each crop, your local FSA agent should be able to provide these.  For convenience, you can also edit from here the "Eligible entities for title cap" and "Estimated Sequestration Percent" fields we saw earlier on the "Farm Specific Data page"
 
 ![](https://ifbt.farm/static/main/images/wiki/fsacrop_update.png?id=1)
 
