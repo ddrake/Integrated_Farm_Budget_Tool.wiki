@@ -105,7 +105,7 @@ It's especially important to specify whether or not a crop is (primarily) irriga
 
 The bottom part of this form lets you update your crop insurance choices (selections).  Our application currently supports only the Enterprise Unit for Farm-based coverage.  County-based (Area) coverage is supported, as are County-based enhancements SCO and ECO.  Reasonable choices to get started with might be "Coverage Type": Farm, "Product Type": RP, "Base Coverage Level": 75% or 80% and no SCO or ECO.  [Video Tutorial 6](https://www.youtube.com/watch?v=Qy8IH09Huvo&list=PLtK9WRr4peUo7E8guq2992McdADixAh1U&index=6&pp=gAQBiAQB) describes these choices in more detail.
 
-After viewing "Sensitivity tables", to be discussed below, you may wish to change some of these settings and see the effects of these changes to cash flow under a range of possible yields and harvest prices.  See [Video Tutorial 17](https://www.youtube.com/watch?v=4JKERvuh9vU&list=PLtK9WRr4peUo7E8guq2992McdADixAh1U&index=18&t=2s&pp=gAQBiAQB) for more on this.
+After viewing "Sensitivity tables", to be discussed below, you may wish to change some of these settings and see the effects of these changes to cash flow under a range of possible yields and harvest prices.  See [Video Tutorial 18](https://www.youtube.com/watch?v=4JKERvuh9vU&list=PLtK9WRr4peUo7E8guq2992McdADixAh1U&index=18&t=2s&pp=gAQBiAQB) for more on this.
 
 ![](https://ifbt.farm/static/main/images/wiki/farmcrops_update2.png?id=1)
 
