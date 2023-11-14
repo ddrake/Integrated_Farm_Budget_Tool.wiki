@@ -91,11 +91,11 @@ Once you've finished updating your farm-specific data, you can return to the das
 To update a crop, click the Edit button for a crop at the bottom of the "Crop Acreage/Crop Insurance" list view.
 
 The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  These are:
-- Rate Yield (typically about 90% of your five-year average yield for the crop)
-- Adjusted Yield (typically about 90% of your five-year average yield for the crop)
+- Rate Yield (typically about 90-95% of your five-year average yield for the crop)
+- Adjusted Yield (typically about 90-95% of your five-year average yield for the crop)
 - Use TA? (typically checked) - this indicates whether trend adjustment was used to compute Approved Yield.
 - Use YE? (typically checked) - this indicates whether yield exclusion was used to compute Approved Yield.
-- Approved Yield (typically close to the five-year average yield for the crop)
+- Approved Yield (typically close to your five-year average yield for the crop)
 
 Your crop insurance agent should be able to provide you with the exact values for these.
 
