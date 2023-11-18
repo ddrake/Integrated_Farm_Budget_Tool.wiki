@@ -93,11 +93,12 @@ To update a crop, click the Edit button for a crop at the bottom of the "Crop Ac
 The top part of the Crop Acreage / Crop Insurance form lets you enter key information about the crops you intend to plant, including some values we need to estimate Crop Insurance premiums.  These are:
 - Rate Yield (typically about 90-95% of your five-year average yield for the crop)
 - Adjusted Yield (typically about 90-95% of your five-year average yield for the crop)
-- Use TA? (typically checked) - this indicates whether trend adjustment was used to compute Approved Yield.
-- Use YE? (typically checked) - this indicates whether yield exclusion was used to compute Approved Yield.
+- A Risk Class or "Sub-county Code" or "Map Area" in the RMA's terminology should be specified if most of the crop's acres for the crop year lie in a high risk area, such as an area which may be prone to flooding.  Your crop insurance agent should be able to provide this information.   
+- Use TA? (typically checked) - this enterprise unit option indicates whether trend adjustment was used to compute Approved Yield.
+- Use YE? (typically checked) - this enterprise unit option indicates whether yield exclusion was used to compute Approved Yield.
 - Approved Yield (typically close to your five-year average yield for the crop)
 
-Your crop insurance agent should be able to provide you with the exact values for these.
+Your crop insurance agent should be able to provide you with the exact values for these.  Three other enterprise unit options, Quality Loss (QL), Yield Adjustment 60% (YA), and Yield Cup (YC), are offered by the RMA, but are not currently supported.  If you would like us to add support for any of these options, please let us know by by creating an [Issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues).
 
 It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want included in your crop plan, simply leave their planted acres set to zero and they won't appear in the output pages (Detailed Budget and Sensitivity Tables).
 
