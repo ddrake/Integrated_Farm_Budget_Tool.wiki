@@ -98,7 +98,7 @@ The top part of the Crop Acreage / Crop Insurance form lets you enter key inform
 - Use YE? (typically checked) - this enterprise unit option indicates whether yield exclusion was used to compute Approved Yield.
 - Approved Yield (typically close to your five-year average yield for the crop)
 
-Your crop insurance agent should be able to provide you with the exact values for these.  Three other enterprise unit options, Quality Loss (QL), Yield Adjustment 60% (YA), and Yield Cup (YC), are offered by the RMA, but are not currently supported.  If you would like us to add support for any of these options, please let us know by by commenting on [this issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues/200).
+Your crop insurance agent should be able to let you know which of these settings are typically used in computing your premium estimate.  Three other enterprise unit options, Quality Loss (QL), Yield Adjustment 60% (YA), and Yield Cup (YC), are offered by the RMA, but are not currently supported.  If you would like us to add support for any of these options, please let us know by by commenting on [this issue](https://github.com/ddrake/Integrated_Farm_Budget_Tool/issues/200).
 
 It's especially important to specify whether or not a crop is (primarily) irrigated, since that choice determines the available set of "budgets" to be discussed in the next section.  If there are automatically-added crops which you don't want included in your crop plan, simply leave their planted acres set to zero and they won't appear in the output pages (Detailed Budget and Sensitivity Tables).
 
