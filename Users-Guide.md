@@ -21,19 +21,7 @@ To get started, point your browser at [ifbt.farm](https://ifbt.farm)
 
 Register for free (Your email address will never be shared by us).
 
-![](https://ifbt.farm/static/main/images/wiki/register.png?id=1)
-
-You should see a message like this:
-
-![](https://ifbt.farm/static/main/images/wiki/activate.png?id=1)
-
-Check your inbox (and spam) folder for an email verification link.  Click that link to complete the registration process and you'll be automatically logged in.  You'll stay logged in unless your browser's session cookie for this site is cleared (e.g. if you log out or clear the session cookie for our site from that browser's cache.  If and when that happens, you can simply log back in to your account with your username and password.
-
-If you forget your password and/or username, you can reset your password by clicking the "Forgot username or password" link on the login form and inputting the email address you used to register.  You will then receive an email that reminds you of your username and contains a password reset link.  If you click that link, you’ll be taken to a form where you can enter a new password.  After doing this, you’ll be able to login with your username and new password.
-
-![](https://ifbt.farm/static/main/images/wiki/confirm_email.png?id=1)
-
-Once logged in, you will be directed to your "Farm Years" page and prompted to add a farm for the current crop year.
+Once registered and logged in, you will be directed to your "Farm Years" page and prompted to add a farm for the current crop year.
 
 ![](https://ifbt.farm/static/main/images/wiki/no_farms.png?id=1)
 
